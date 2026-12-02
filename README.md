@@ -1,5 +1,11 @@
 # BTC scalp race entry
 
+[![make.fun](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/EKXr/btc-scalp-race-1201/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/EKXr/btc-scalp-race-1201/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+
+[Bounty page](https://make.fun/bounty/btc-race-4h-20261201-1000).
+
 Deterministic TypeScript bot for `btc-race-4h-20261201-1000`, using the supplied `agent-fun/bars-replay/v1` shim. Run with `node main.ts` under Node 22. No network, external files, clock, environment, or randomness is used by the bot.
 
 ## Two modes
